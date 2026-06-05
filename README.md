@@ -1,2 +1,8 @@
 # Async-RAT
-AsyncRAT RAT fully fixed by nightcore team
+**AsyncRAT RAT fully fixed by nightcore team**
+
+All modules are working. Download in realeses.
+
+Fix date: 05.06.2026
+
+*Use on your own risk!*
